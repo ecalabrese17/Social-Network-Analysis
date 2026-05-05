@@ -1,0 +1,14 @@
+.*
+
+*.pkl
+*.pickle
+*.gpickle
+*.json
+*.gz
+*data
+*.zip
+*.tar.gz
+*.md
+
+!.gitignore
+!README.md
